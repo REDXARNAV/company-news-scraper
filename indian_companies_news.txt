@@ -1,0 +1,904 @@
+[
+    {
+  "company": "Infosys",
+  "total_articles": 100,
+  "articles": [
+    {
+      "title": "Infosys Unveils AI First Value Framework: Uniquely Positioned to Capture New AI Services Opportunity of Over $300 Billion - Infosys",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYjEwNTdtT1lDWi1BSEp6bTYxNTJORzZlcFUyNFBhM2pNTjFFU3lJeC1DNHJ3Y1hvTjJwcEZGOEJRUjhOSGVSOEhwZHhwbmd1T3hJWHRtd0sxSm0yMldUWF9SVEw4Q0RCY21Nd01kbFZ0bjBkZUVidnRFaXdjdGpndWJRdmZEdlRNZ3FlZG9ZNHY3aDB1?oc=5",
+      "published": "2026-02-17T12:41:26",
+      "summary": "Infosys Unveils AI First Value Framework: Uniquely Positioned to Capture new AI Services Opportunity of Over $300 Billion . Infosys is a leading AI service provider in the world .",
+      "finbert_sentiment": {
+        "label": "positive",
+        "confidence": 0.8888
+      },
+      "vader_sentiment": {
+        "label": "positive",
+        "confidence": 0.6369
+      },
+      "keywords": [
+        "ai",
+        "infosys",
+        "300",
+        "300 billion",
+        "ai service"
+      ]
+    },
+    {
+      "title": "Ranking TCS, Infosys, Wipro, HCL: who thrives and who survives in the AI era? - The Ken",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ05ncEdDbTJsZmxEaVpwVDlLLTU5MTJTTFlrZEhsZjNqMHVBVXhaSjVGMV84M3NGOW1KSTNWb2dSQ2FmVXpUVGpNMGhQTUQ0VHN5Z21LUGh1aDZ1dVdOQ0x0OFoxMDlpVXJrMXJUcGplc0VNS2tEcThHdGphRFhvN3hpb19sMmktdHhaMkV5UF9pTl9BQzU4XzF5a0lIVm9nMUcyTC1JM2N2cTRNNzRGUFZsWFlyMmM?oc=5",
+      "published": "2026-02-13T02:54:56",
+      "summary": "the Kenny - the 'who thrives' - is the 'who survives' in the AI era? the Kenny - the 'who thrives'",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.9303
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "kenny",
+        "kenny thrives",
+        "thrives",
+        "ai",
+        "ai era"
+      ]
+    },
+    {
+      "title": "Anthropic and Infosys collaborate to build AI agents for telecommunications and other regulated industries - Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MVVlaV1RBOS0xWkYzRXhjaHM5SVc3SFV1RkExNEVtNk5JMjBackp6NDFzN2pvakI4MThEWWx3eFE5RnJveHBWcVhjdlozZjh2Y3ZIT2JXUm9kU2Zl?oc=5",
+      "published": "2026-02-17T06:27:01",
+      "summary": "anthropic and Infosys collaborate to build AI agents for telecommunications and other regulated industries . anthropic and Infosys are collaborating to build AI agents for telecommunications and other regulated industries .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.8634
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "agents",
+        "agents telecommunications",
+        "ai",
+        "ai agents",
+        "anthropic"
+      ]
+    },
+    {
+      "title": "India's Infosys ties up with Anthropic, days after IT selloff - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSnFyRVFPQmxrcGhEeE03dFBOTDBjZHZXeFJZdHM1VE1tSUpNWXFROFNVTXBxWlFEWUROREMwOTZUc21abUh2aXJfWFVYbXN0VS0zUGlJd3JseWNWcG5PTTd1bVlDdkRLRG1jdC16RV9Pei1GbXI4YzdPTklRTGtoQndocjVvbVhfdy1nb0hVTjJjcFg2cGJXbHZCOTg3MjFOVk9reExKOG5jMXFwaHVhZG9vV2g2UQ?oc=5",
+      "published": "2026-02-17T06:27:25",
+      "summary": "Infosys ties up with anthropic, days after IT selloff . Reuters reports a selloff . Reuters says the selloff is a 'stupid'",
+      "finbert_sentiment": {
+        "label": "negative",
+        "confidence": 0.9189
+      },
+      "vader_sentiment": {
+        "label": "negative",
+        "confidence": 0.5267
+      },
+      "keywords": [
+        "selloff",
+        "reuters",
+        "selloff reuters",
+        "anthropic",
+        "anthropic days"
+      ]
+    },
+    {
+      "title": "Infosys' $400 billion AI dream fails to arrest stock slide, but target prices go up to Rs 2,050 - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVnhRVEZVbE9oTzY1STAtWVpmNkxlWTFIWHZNY1ZVVUJCOVRUTEFibG9wNGRrN1k5amR6dHdfTG1ZV0JZVHh2ZnIzX3BvUXVBbE1jRDZfaXVWdERTZGxyaVdXYUlfTDdTOG5kRGFONmpRYVZzRVBXV09VV3pHbm5kelFfUml4b0p3MHk5UkU0a3hFeDZwN1RsbkdOcEhjX0ozWGFkbVdsY085S1A3Y2RLYUtHaEtwYWloZVhlT3lNWXAzWHlBU1dBTzRrWGxrTDhFbzE5Z2ttM1N2VDdlTkNiTXp0UkpJdEJmbGZZSk1hdWJWRElldGFmNdIB_gFBVV95cUxOUlZQWHhkTlJ6MHFIUlpma1BYdHktdUFQMzd0UWlMenRLZFhZRUl6UldTaFRUdEdqQjA0LVZsQk5RUzMzalVzX1drTjMtbVQ1YzRnVmwzM3BndEN6aDNCLUp6MHlDZEg1R08tcnhYOGRJcDVtaFdYR3dXY0pONEZHWW4zRXpYSThRbXZmdGRQQ19sZ09TakdnWmk5N2FJWFpaVFNTRUlib3RNcmM4WnAxcGU1bDc1Uk1RYy1BclNGR01BSnV5aFRpSXBrdDFkNTlDOTROSnlVc1ZOQlpucllzR0loTnQ0bDJnSFFJTkFrOWVzandITjVHNXRuR2Nsdw?oc=5",
+      "published": "2026-02-18T05:26:49",
+      "summary": "the $400 billion AI dream fails to arrest stock slide . target prices go up to Rs 2,050 . the economic Times says . the dream is a 'dream' .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.6293
+      },
+      "vader_sentiment": {
+        "label": "negative",
+        "confidence": 0.0516
+      },
+      "keywords": [
+        "dream",
+        "050",
+        "050 economic",
+        "400",
+        "400 billion"
+      ]
+    }
+  ]
+}
+]
+[
+    {
+  "company": "TCS",
+  "total_articles": 100,
+  "articles": [
+    {
+      "title": "TCS and Honeywell Collaborate to Enhance Autonomous Operations for Buildings and Industries with AI - Tata Consultancy Services",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLVQ0TnEzWW15by1NOFJuMGVsRGxNTWR1TDdVVkNDdDFPcFFmN0xkRmxQRkEwQVVxRHBhRDQzaWUtTVZYWnV5STM4RE9aMWJCdVBXcktuVDZsbXZKTjFnT1pEa2FNZlNUWUlXSWsyMG5NVUNyZGZNQ1J0ZHhIRGljZC1qekIwRW44ampnQ1pHRDZUaEF2Y2NLcklxaFRsNkRHdExPUHpDeGtWZ0FtV044Y0ZhRGlrNmpRV1JJNjItQXhHUjJZYld3RW9aOVB6SDBvS01vN0tKVkhhR2V3eFZGZ1NPT2U?oc=5",
+      "published": "2026-02-11T07:10:02",
+      "summary": "TCS and Honeywell Collaborate to Enhance Autonomous Operations for Buildings and Industries with AI . Tata Consultancy Services is a consulting firm that works with a number of clients .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.8652
+      },
+      "vader_sentiment": {
+        "label": "positive",
+        "confidence": 0.0772
+      },
+      "keywords": [
+        "ai",
+        "ai tata",
+        "autonomous",
+        "autonomous operations",
+        "buildings"
+      ]
+    },
+    {
+      "title": "Notice regarding Acquisition of Shares in TCS Logistics (Private) Limited - nipponexpress-holdings.com",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5waWJyQUdNVzk1bmtiSGlldlQzZEY5OHlvcHA2Zm5COTI1V2R0NG9iTzdNUkRQbzF3eF9GOENhZlFpc1otSEtVbFQ3ZUZGTWRZbGR6aGJ0ejQwWkU4N2x1Qjl1TGFybi1FUkRUSHJsUzVnRzRPcnUw?oc=5",
+      "published": "2026-02-03T08:00:00",
+      "summary": "Notice regarding acquisition of shares in TCS Logistics (Private) Limited . nipponexpress-holdings.com . nipponexpress-holdings.com .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.9487
+      },
+      "vader_sentiment": {
+        "label": "positive",
+        "confidence": 0.0772
+      },
+      "keywords": [
+        "com",
+        "holdings",
+        "holdings com",
+        "nipponexpress",
+        "nipponexpress holdings"
+      ]
+    },
+    {
+      "title": "AMD and TCS to bring state-of-the-art ‘Helios’ rack-scale AI architecture to India - AMD",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTXhldm5zXzVUMmhmcHprRy1Cd19CYXo0MHFENkIwOERERWRPTndVeC0tWnlzSzNJV05FRzhTWFpFYTFGTW5NRnpmc1B6dENVTm9wZzY4UHhvLTFsMENDb0dlVEhJcGJJc0FXckdGUXNGZFhzbmJnTXZUd3hWR2RhRkQ5VkdOUTJUX1VKNnA5cUp3ZTFWRkRCQzdmc0JRbVZLV1Vza3NNd1dlcHVVX2Q0?oc=5",
+      "published": "2026-02-16T07:00:00",
+      "summary": "AMD and TCS to bring state-of-the-art ‘Helios’ rack-scale AI architecture to India . AMD and TCS to bring state-of-the-art ‘Helios’ rack-scale AI architecture to India .",
+      "finbert_sentiment": {
+        "label": "positive",
+        "confidence": 0.5154
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "ai",
+        "ai architecture",
+        "amd",
+        "amd tcs",
+        "architecture"
+      ]
+    },
+    {
+      "title": "TCS shares crash 44% from peak to hit over 5-year low. More pain left for IT bellwether? - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcnhiSDNCblJnRWNZZ0JRZnIweEpTNlVWY3dtOWVCY0hOaHJwa1VpakVXVU1OYUVzSFQ0Y2pfdE1GS1pOVnVRNkpxS1BoWmZoMGxNZU9NbU9Obnp5ZVVuSjlUeGo0SnItZWNyaDZRMGtNVkJ2NUFwd2c5OVFJbWNkRXVJNXZ1cXV3OEp0TmFPemhqcXh5aV8zQmM3dkN5cFpBd3FLVXhlMmFCNHRyV2I0S2R1Zmdhc1VESGlybWdOUXBOeERTSDZjOG9XSDRQN3pVN0pSQWtRQk9iSmVnODZjYTdfUVJ3N2lQdy04Yl9XdFjSAfYBQVVfeXFMTmo1ak15SXpleE1fYjhocDJ6cFdiVlJuLWdyVGtrZ2JkdUxGSzJRcXlMa3BGa2RkZXRzSU1zbGFqeGY3SkRXa0lvVW92TV92aWlSTy12NDlLQjIwMFdNeEt1d2h0QWV2N3ZOb0JxUWVDVUEzc1NUZE51ZWtNNENtZURoU0I0R3poT3N6cXdubjlUUmhQd09Lc21sZnQ4TjZxN3JYXzF3ZjRNLVJ3SjBMR0NjM1FEQXJWOHpMTktiQS1sOE5QalYxY2pBRzhmbXd1S3NKWllEcEVoMDkwbWVQMDBrZ1N2RE4zdnNtOVNpWTM1U3JDc3NB?oc=5",
+      "published": "2026-02-13T07:11:07",
+      "summary": "the economic Times says shares crash 44% from peak to hit over 5-year low . the economic Times says shares are a bit more pain than ever . the economic Times says shares are a bit more pain than ever .",
+      "finbert_sentiment": {
+        "label": "negative",
+        "confidence": 0.964
+      },
+      "vader_sentiment": {
+        "label": "negative",
+        "confidence": 0.7496
+      },
+      "keywords": [
+        "economic",
+        "economic times",
+        "says",
+        "says shares",
+        "shares"
+      ]
+    },
+    {
+      "title": "Ranking TCS, Infosys, Wipro, HCL: who thrives and who survives in the AI era? - The Ken",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ05ncEdDbTJsZmxEaVpwVDlLLTU5MTJTTFlrZEhsZjNqMHVBVXhaSjVGMV84M3NGOW1KSTNWb2dSQ2FmVXpUVGpNMGhQTUQ0VHN5Z21LUGh1aDZ1dVdOQ0x0OFoxMDlpVXJrMXJUcGplc0VNS2tEcThHdGphRFhvN3hpb19sMmktdHhaMkV5UF9pTl9BQzU4XzF5a0lIVm9nMUcyTC1JM2N2cTRNNzRGUFZsWFlyMmM?oc=5",
+      "published": "2026-02-13T02:54:56",
+      "summary": "the Kenny - the 'who thrives' - is the 'who survives' in the AI era? the Kenny - the 'who thrives'",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.9303
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "kenny",
+        "kenny thrives",
+        "thrives",
+        "ai",
+        "ai era"
+      ]
+    }
+  ]
+}
+]
+[
+    {
+  "company": "Wipro",
+  "total_articles": 100,
+  "articles": [
+    {
+      "title": "Wipro and Factory Partner to Accelerate Agent-Native Software Development For Enterprises Globally - Wipro",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVEpyVHZKcURHa1kzQklZUWhSMXlpX3Bha3VkazFld1dtMVZjT0t2ZEpuV0VEajZ5Z3BXd0ZCaUF5TkNyTGZJR1dRNm9ycVF6S0R3U3htMk9WUmZTbHZuUjdvOGl5UnZnVHR4NE5sVEN4Nzg4NHFUbkRzLVZPQmhtSTl4aTR4S2NSZFhmRVc3R1pDUERWazljdmlfQWs4LVBzQjZVemR6blplZzRiaVFDZ2RQLTI5X19RbXJMZF9fWmRmbDlTQmVJOFRBZWMxbU1kem5GMk5QQm4yMEZtQmNxUS1HZG0?oc=5",
+      "published": "2026-01-28T08:00:00",
+      "summary": "Wipro and Factory Partner to Accelerate Agent-Native Software Development For Enterprises Globally . Wipro and Factory Partner to Accelerate Agent-Native Software Development For Enterprises .",
+      "finbert_sentiment": {
+        "label": "positive",
+        "confidence": 0.5135
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "accelerate",
+        "accelerate agent",
+        "agent",
+        "agent native",
+        "development"
+      ]
+    },
+    {
+      "title": "Ranking TCS, Infosys, Wipro, HCL: who thrives and who survives in the AI era? - The Ken",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ05ncEdDbTJsZmxEaVpwVDlLLTU5MTJTTFlrZEhsZjNqMHVBVXhaSjVGMV84M3NGOW1KSTNWb2dSQ2FmVXpUVGpNMGhQTUQ0VHN5Z21LUGh1aDZ1dVdOQ0x0OFoxMDlpVXJrMXJUcGplc0VNS2tEcThHdGphRFhvN3hpb19sMmktdHhaMkV5UF9pTl9BQzU4XzF5a0lIVm9nMUcyTC1JM2N2cTRNNzRGUFZsWFlyMmM?oc=5",
+      "published": "2026-02-13T02:54:56",
+      "summary": "the Kenny - the 'who thrives' - is the 'who survives' in the AI era? the Kenny - the 'who thrives'",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.9303
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "kenny",
+        "kenny thrives",
+        "thrives",
+        "ai",
+        "ai era"
+      ]
+    },
+    {
+      "title": "Stock Of The Day Sell Wipro Futures: SL 234 Tgt 226, 223, 220 Globally, IT stocks looking very weak due to AI fear Sell Infosys Futures: SL 1490 Tgt 1455,1440, 1420 Globally, IT stocks looking very weak due to AI fear #StockOfTheDay #Wipro #Infosys #ITStoc - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1N0UGo0VFpkbjZrUjQ4ajN2VGJFdU13SUQzYjBzd0xOZGdZRm85c2ZTWG9SLVNuLXZFMjdHQXUtYkE5UXZKbEd5MWV2d243bVBjQVBBV0tPVXR5RWZyWVVzSW9FaHlhdVhOR1ZIcDVPV1ZCczBTS3BQNnU0OGt4cllaNElDeGw1a29NREd0SEY5V0l5Y2VxUkM2Z1BJQlluT2tsb2tKVDd0N3NOcWRLdmprdW9oVjJxNFNoRE1NT003TjRqTjcxUWdjN09RMHBWQnhwbkFlbTlzMHFLem42OQ?oc=5",
+      "published": "2026-02-12T03:43:34",
+      "summary": "stock Of The Day Sell Wipro Futures: SL 234 Tgt 226, 223, 220 Globally, IT stocks looking very weak due to AI fear Sell Infosys Futures: SL 1490 Tgt 1455,1440, 1420 Globally, IT stocks looking very weak due to AI fear #StockOfTheDay #Wipro #Infosys #ITStoc - Facebook .",
+      "finbert_sentiment": {
+        "label": "negative",
+        "confidence": 0.855
+      },
+      "vader_sentiment": {
+        "label": "negative",
+        "confidence": 0.915
+      },
+      "keywords": [
+        "ai",
+        "ai fear",
+        "fear",
+        "futures",
+        "futures sl"
+      ]
+    },
+    {
+      "title": "After over a year, Wipro to resume employee salary hikes from March 1 - People Matters - HR News",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT0ZuQWJSSFpMWDRxRlpUU1hmS1FMT3pPRkpNb3RKaFl1OWhlQnFaRHJBSmJHWmROeWFmOHIyUEJoX2tSSUprVGtBZTJVT0czSUhqQ2k0d2Nnc0JiX29GNGRqSUlIMUViS1dmOVFQRm5taEF5RUNYVS1Ic0RsRjZneUVKcXdtWEstcTh0cENyUkRHYXhHSEJUbGRORWVGeDhqX3JDeTM5UjNlamhCUTJua1hKMmxkOXNQcGFzR2dNdkdxc05MeFczRmZkZlRkdHlMdmRoWnVnbw?oc=5",
+      "published": "2026-02-13T04:32:15",
+      "summary": "Wipro resumes employee salary hikes from march 1 - People Matters - HR News . the move follows a year of employee salary hikes . the move follows a year of re-elections .",
+      "finbert_sentiment": {
+        "label": "negative",
+        "confidence": 0.5954
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0.0258
+      },
+      "keywords": [
+        "employee",
+        "employee salary",
+        "follows",
+        "follows year",
+        "hikes"
+      ]
+    },
+    {
+      "title": "Karnataka High Court imposes ₹50,000 costs on Wipro for ‘abusing process of law’ and denying legitimate payment to ex-employee - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQaHhjN1hPUGNjN1RoOGE0OFhsNTRWQzZHSlNpNDZEN3NtTkdXX2E1QWFuUjVfaUdlSHVmS0E5X2t1TmtQQVF6UmZITS1zTFVjejRmdlhid1RBQkppWHp1WGxqSU5Zd1RPOUtaNnh4bkh0YmtpT29iVEVuU3BrVC11cXVqUDJfdHRkUzkyUTVXd0gtRTRSWFQ2T2x5cHVBNkRvUGY5dHpKWE1pREJndHRiLTJCWmlXbWxlOVlYQldIQWhqbWhaOGhWQmlfOEJTTG1rSkhwOHRYcGd4c2dQYWwxQ1AyMGliUHluVjVCZGNoVDFwTk9lbkoxOXVWSFByMl9SME9rQ0FxQkFEV2lwZFBkanVaemNTOS1UOVVJ0gGiAkFVX3lxTE8tVks0eDlETHNTVld3WWlrTmtyM3NDQzByaW5iMVR4QVBSandPQ2MzRTQtakt1Z1ZubVowaVFnLWg0YmlwYVdzRkxwQzlBUjZ6aEhad2VjVXczZXNnOElhVGxLNnlIQlZyZEtwNkxUNWhOZDRfN0FBT0lYd1AzSWR0UmRmX0psbUhyVzVNV3NzeFpibFd3TndSRVJ3MEttaG0wZWRrbDlPMC1wLXZaa1BydkhYTlNhNnF1V1dyWGZ3YTA5bkY3VGw4RzlubEgwaUppcE84YXRBZzRPUEFiTlAteWZWWm4xdVZyTURWMVgteG4xR3IxdFBheTJ4YkdxaFcyUXk2TVVGZmtteHNjalY1TWl2NGhwSXZiUnQxUFpRR0l3?oc=5",
+      "published": "2026-02-02T08:00:00",
+      "summary": "the 'abusing process of law' imposes 50,000 costs on Wipro . the Hindu imposes a 'abusing process of law' and denies legitimate payment to ex-employee .",
+      "finbert_sentiment": {
+        "label": "negative",
+        "confidence": 0.7679
+      },
+      "vader_sentiment": {
+        "label": "negative",
+        "confidence": 0.8625
+      },
+      "keywords": [
+        "abusing",
+        "abusing process",
+        "imposes",
+        "law",
+        "process"
+      ]
+    }
+  ]
+}
+]
+[
+    {
+  "company": "HDFC Bank",
+  "total_articles": 100,
+  "articles": [
+    {
+      "title": "India cenbank gives ICICI AMC approval to raise stake in HDFC Bank to 9.95% - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ3UwWE1vb2dYcUdmNmlBSm8tdFk0Y0tfNlRhZDZzYnVGcUpWN2RhYjVQTDlRUHVkcG5WR0w0YkpGWmY0SE81cEVIeGlFZEZzdDZFd09lanFpTWozak5XR2VxenQ4b0luaExrOUl4U09zMHp0ajMtQ19tWkZwRGFFZ3VSVFVzTnRwLWJ2WGR0UjNuLWI1WXVOVzBqQmdEYTNzQkYyU2FrcVJwR1ZzZFdmdzZ3?oc=5",
+      "published": "2026-02-11T21:13:23",
+      "summary": "cenbank gives ICICI AMC approval to raise stake in HDFC Bank to 9.95% . Reuters says cenbank is a 'failure' to raise stake in the bank .",
+      "finbert_sentiment": {
+        "label": "negative",
+        "confidence": 0.5234
+      },
+      "vader_sentiment": {
+        "label": "negative",
+        "confidence": 0.0516
+      },
+      "keywords": [
+        "bank",
+        "cenbank",
+        "raise",
+        "raise stake",
+        "stake"
+      ]
+    },
+    {
+      "title": "Leading by example: How Aditya Puri took HDFC Bank to the top - McKinsey & Company",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMU95Ry1BbjYzbUFXSGNZM24tdnBIRWtqTko1bUF3TFEyMzBFZEtVeXN2QmZYNnVPamNITHZNZTRPSzZOUVNmRkxVazdMckFNMW9mUHdHdkwwNE1KQWdlVmhJeW4tS1daX1hxeG05T1VXc0Q3SFdPT0pmQ0Z5ZXUyZFZDZS1RTmo4ZmtQQjNYN0NuaEtfLWRTYVY4VzgxTUhLbjZ0Wmd1MjFqdGF1Q3JQd05HS3NTc1owb2c?oc=5",
+      "published": "2026-01-20T08:00:00",
+      "summary": "how Aditya Puri took HDFC Bank to the top . McKinsey & Company took top spot . how Aditya Puri took top spot .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.8712
+      },
+      "vader_sentiment": {
+        "label": "positive",
+        "confidence": 0.5267
+      },
+      "keywords": [
+        "took",
+        "aditya",
+        "aditya puri",
+        "puri",
+        "puri took"
+      ]
+    },
+    {
+      "title": "HDFC Balanced Advantage Fund cuts stake in HDFC Bank, M&M, HAL, 15 other stocks in Jan - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU0FhT1FuSmRZSExNUWVWQlV5ZWpYb0xVblJlcFVJM2xjUnVEeTlLbWx0em5VLXVIXzB6TWZveVczYkFiX29HZzhnWGFCdUxOeTh0SUxBUm4zc2pXS2JvNnNERTVOU2kzbnNJeHNZRjVQVGoybGc3SC1YQjJoOThMNmVZT3QxSHpkYmVXUDZaZUVvdXlKOTlwYlYxcGdTb01BN0JhVTFnQTBzRGRoa3FyUUpGTHN0aTRBT3VfazBINFhScDhrejY3UDVOaEc0NDFQeXBsbzBUMk9jX21iWXU0b21n0gHnAUFVX3lxTE5CQzR2TEM3c1Q2V00zT1pLWW1qME1hUW9CWkF4V3l2M2RaV2M5TDM4UGpjZ0VPUTN0QzI3b2JLRThSVTBRd0RXS2dQX1JuQ3E0YUxaYnJZeC1sZmI2MUxWUmtxLWJYb0EzMlJOZ3N4YmUteHVkLW1haUpKZXNNdy1Kc0hrWlNFZlhESnlsZkxUQjNIYW1wVFdWcFJ1V0xyNkktWkcwREYwRnFZdEJhZmU0NUtyWTg2LVRQRFFnbWxuZVlUUHNYc2NfUmNvVHRwTDlUbDFOMC1EbnczejE1Nm91YTBMVmZ5TQ?oc=5",
+      "published": "2026-02-16T04:59:39",
+      "summary": "the balanced Advantage Fund cuts stake in the HDFC Bank, M&M, HAL, 15 other stocks in the economic Times . the balanced Advantage Fund cuts stake in the bank, M&M, HAL, and 15 other stocks in the u.s.",
+      "finbert_sentiment": {
+        "label": "negative",
+        "confidence": 0.5748
+      },
+      "vader_sentiment": {
+        "label": "negative",
+        "confidence": 0.1027
+      },
+      "keywords": [
+        "15",
+        "15 stocks",
+        "advantage",
+        "advantage fund",
+        "balanced"
+      ]
+    },
+    {
+      "title": "\"Thakur Hoon Main\": HDFC Bank Staff's Viral Outburst Sparks Caste Row - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNclF2dTdXRUo4ajMzNUlaYjZCdmdzVWV6dUhjUVV3RXdZREk1N2cxUE5WRjJvRVVyVUF6V2Q1VlN1TjZ3ZnJSSnRGTV85OG9QMkI2bHVncGVjdS1XclZENWRVRjZqV2JlVUFNX1B0R1E1WWo4VjB5a3pxMEZsV2paalB4LVZOQ1lPOHk3OGRya1g4VFJlY3hSbnF2dmpXdUJTbjZYV2N5VHJEZ9IBsgFBVV95cUxOTXFObWh0M01lX1R1bVhxdHVBdGlLVkVVN0g2aHo2S2F1OWlPTThHUmxVOEVDZzNGRWhEbmVpQXFkck14YmFTbDFsdEFaZWl5VjUyc016TlU4cmJ5TmZjT0cwS19zTHhsUl90c3VsOGxqRDFjbm9CWjNicHg2T0hUcjE2Y21lNlBoV0xUQnFnazVtb0FvN3lKeFppZDVQMkNBMTNzQTBCQ04zcjBUUTFZZGx3?oc=5",
+      "published": "2026-02-09T08:00:00",
+      "summary": "\"Thakur Hoon Main\" caste row . NDTV . . . . . . . . . . . .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.916
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "caste",
+        "caste row",
+        "hoon",
+        "hoon main",
+        "main"
+      ]
+    },
+    {
+      "title": "SBI vs HDFC Bank Q3 comparison: How both banks stack up on key metrics - Upstox",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa0YxWWhVaGtJN0VFeXRqY0NKaEdhMnFPc1FXT2tlUTFXQzJLZXAxQk1EMGNzWVhaLWFxMzlfNUdTb1VBZ204bERmYVplYzgtRUpaXy1ta2MyUHhCM2xHN0hjelZKVDV5d0xDQzBiaE1vNEhvVGlNTEhjZmFRd1dRU1RrbjRhMVduTTROUmEzdGJQcWNCcXRZcGFHZ2YtdjdXd2dDQ0pZT2tUdlBlNi1udFhPYmpPUW1XUkxfb1lLQkFRUnF1NVNZ?oc=5",
+      "published": "2026-02-10T08:00:00",
+      "summary": "comparison: how both banks stack up on key metrics . upstox vs HDFC Bank Q3 comparison: how both banks stack up on key metrics . upstox vs sbb vs sbb vs sbb vs sbb vs sbb vs sbb vs sbb vs sbb vs sbb vs sbb vs",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.5729
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "vs",
+        "sbb",
+        "sbb vs",
+        "vs sbb",
+        "banks"
+      ]
+    }
+  ]
+}
+]
+[
+    {
+  "company": "Reliance Industries",
+  "total_articles": 100,
+  "articles": [
+    {
+      "title": "Reliance Industries merges 16 step-down subsidiaries into Reliance New Energy - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcjVudzJzMWtmZVc3eGtFLWJ1VERsV19fRkNUeDk0UkxqQzFtbzBieWtvdmRxTWVKVVlpRm53YV9teEN4LXQ1cmxUSVNSRkhNSkVzX3IwZE9JYXhmWmoxX0w4OWQ4NXdtcEtDemtRajhEaUhIYW0yNG8xQS12S24wWDFpSVA5UVR2SWU5SmlTYTZGUHhnTHZfeEMtMzlHS1dCem5od3BtT0RjV1UyTGplb3dKM18wdnpiLTBtNU1xc1VlelhCRUI2NnY5Um1yNGQzY1dNcWhONV9jdlhEOUUtZzZ5c2hwRllReDkySUJDLXAwZkHSAfgBQVVfeXFMT2NHX0lQdDVXOXUzZEstSHlQVTB4UVFzQ05MLS11SXBCa3dKeFRuQ1hLNmJfcVRoLWJyeHctaGU3bFViWjhDVkRsYnJVclBfWlBMc3dCbXdPRjFxSmN2REZtUkZpeXF0MTNYc1Z3cFZoSHl5ZE9UVFNaRGszdGh5Nlk2QkhVeVRIajBFZGMtUUpPSDlJOHc0VjJBV2RnRHJKcWpMZGRHZmlhZEwzR1NmX1dOeklNdjN0ZC02T0VSaktfeWRzbGVETjRJUmU1ZVNFaTRhVTlZekRsSnF2enZGUnFNTTVYanhvN3NmLW5fY0hodFhLT256RkI?oc=5",
+      "published": "2026-01-22T08:00:00",
+      "summary": "fusion of 16 step-down subsidiaries into Reliance New Energy - The Economic Times . the company is a joint venture with the u.s.-based company .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.9484
+      },
+      "vader_sentiment": {
+        "label": "positive",
+        "confidence": 0.2732
+      },
+      "keywords": [
+        "company",
+        "16",
+        "16 step",
+        "based",
+        "based company"
+      ]
+    },
+    {
+      "title": "India’s largest company is caught in geopolitical tensions. But it faces the biggest challenge at home - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTEdERy1HblNQcHF1RmM4RUpzaVdNckJVV3VNdExCeFBJQUszd3pvaW0xTDJJVTJUUUE5WDUwT0xCeXVDYXFDbkw0WklBZ3lDVmNUa0QtRHlxNGdEWUFxRnlWdzltY0I0Y1hPaGhMbkZlX3VJRnctVkoxLTd3cVJVeGlhVDNTVUlSN2tkOS1LMVVyaE5XUHkxaHk2TTRHS0NzVHBV0gGoAUFVX3lxTE1ZY3BwdnhJVDc3OFE2Z1oxN2ZBQzhwck1DM29tT0lRdGgza0o1Q1Zxb1BHOThnSzdfaTdaaThoR3Y1dXZyaWtTMlFyYzFnVGdXdEdBTzFnSkl5MzBZMXdid1dxai14b19NaGhOeDhSLUh5YWJBNm9ld1NmME9MakJGUFNXcE1JV2ZsWlhfazZ3SFlERTlJZWJHM25QRFNqR2J5U08yMi13ag?oc=5",
+      "published": "2026-01-20T08:00:00",
+      "summary": "the company is caught in geopolitical tensions . it faces the biggest challenge at home - CNBC . the company is a spokesman for the syrian company .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.6137
+      },
+      "vader_sentiment": {
+        "label": "negative",
+        "confidence": 0.34
+      },
+      "keywords": [
+        "company",
+        "biggest",
+        "biggest challenge",
+        "caught",
+        "caught geopolitical"
+      ]
+    },
+    {
+      "title": "Reliance set to buy sanctions-compliant Russian oil in February, March - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNckE2azVzdjE4dkpHc0pqejQ5azdsN2s5WnhnSF93SG5ldEJyNTNHeU9FT3dDYmEwT0F1c0NvQWRFZVAzNzFiVFBpWWpzOS0zcUlLU1lOYkdmZEhYT1l5b3Q0Vm9jRzhmUk45aks3bHhYNU0zTUowWG5xZlkteDJYWEI1QWx0Z1A5WW9fVUZNdU42bFNKR25oNlctd29BakdDLUpxWks1d3FKSm43cW5BZnY1NlJJdFlES2NFSlpBQmZpLWdlUDdQcm54WlpFa1dxbWg2LdIB2gFBVV95cUxQQ2hwakFPRENja0M5N2JtWUtsQ1hmc2V5SDJrQU0xVVBSTUpCWGd3ZnMxNEN1MVJkMHp2aU9zM0hqdy1TZ1Vtd2J2OWxsSVFaQTctTjF6WTN6NnVzQzFqTFZPZU1nLXd6MEFXQUMyTzg2WmIyYS0xSEhFeHE2ZGRYVlZZZjB6bmFMV0FlSEJ2b29RREZoemFiTmNFekNHU3dWZnhTcjV5ZkNGRkZEY2RSRWJ2WDRWN3hSMUFIeXZtQ3UwaG9FTjhhVWxRRDJfNFFCLTNhc2VNby1mUQ?oc=5",
+      "published": "2026-01-22T08:00:00",
+      "summary": "reliance set to buy sanctions-compliant oil in february . the company is set to buy sanctions-compliant oil in the u.s. in march .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.8208
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "buy",
+        "buy sanctions",
+        "compliant",
+        "compliant oil",
+        "oil"
+      ]
+    },
+    {
+      "title": "India File: Ambani's Reliance faces a rare January setback - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYi1wQURoZk82Vnk4czBWTWFCek43TDZESnhSVXpncHRjSmo0R2ZLUkNuMUV5WXZld05DR2dsSjNFQlVoUnFELXpwUnFhWnYyOXZwQml3NWp2R1B2cW41TUM0X25sVnBZYUwyajZUdXl0aWk3eTJpbF84MDcwZHVMNzRNNUw0Q3IxOXFkQi1LYkhXYUtJV0tpSGZmMUZhN042dFV4eQ?oc=5",
+      "published": "2026-01-21T08:00:00",
+      "summary": "Reuters: 'i'm not a big fan of the savage savage' . Reuters: 'i'm not a fan of the savage savage'",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.8306
+      },
+      "vader_sentiment": {
+        "label": "negative",
+        "confidence": 0.9316
+      },
+      "keywords": [
+        "savage",
+        "fan",
+        "fan savage",
+        "reuters",
+        "savage savage"
+      ]
+    },
+    {
+      "title": "Reliance acquires U.S. license to import Venezuelan oil - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzRTeE5hSTJhRGNNUDhCSEw4cC1iU0FuUE4wYWdDYm9JWm1QU0lGTHVfUFl2b1hvbVdYRkI1VklZVTZseTItWjFSblF0d21tWUd5eHpyWHFKVFhZTkdnRy1zRC00clk3X0hrMmc2TkVQTnVUSUNUR0pseWJYMHh2d2o0aVoxRHVWdWtVcEtESnRHX241QkRId3hlaXU5R29TUlFaVWlsQmPSAa8BQVVfeXFMTjViOF9zTkl3aElsTkpOd1JxdktZOHY4WHJlemtKZ1ByeDB0QlByR0tObXNMbm9RNmh5aDhWMHEyUGRlMlFnd1ZvMlh6X1lmUF9PVFNHQ1ZzdTA5X1N2eGtYS0RvYW1PZm1aanJWRjd4UXItMWp6NWl5Z2tVZ3MtOUt1OUpNN0x6OXpNTW1VWDB5djVuTlZFNHloTk80dlhSdncxbnE4Rl9aeGlrRGVvTQ?oc=5",
+      "published": "2026-02-13T11:16:00",
+      "summary": "the Hindu - the Hindu - acquires the license to import the oil . the license is pending . the u.s. is acquiring the license to import the oil .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.9415
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "license",
+        "hindu",
+        "import",
+        "import oil",
+        "license import"
+      ]
+    }
+  ]
+}
+]
+[
+    {
+  "company": "ICICI Bank",
+  "total_articles": 100,
+  "articles": [
+    {
+      "title": "ICICI Bank Holidays 2026 | State-wise ICICI Bank Holidays List 2026 - ClearTax",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yUFVsUjhhZ0NXQ1NYUGNwT1ZCNnlWMjNGdnBpbkNzbDc4YkJURGNSZ0htWlh2MEJtZ2dMcUpraU9KWTlRVzluTjF0U2RPZlNvVkpCY1N5bHdQN3RmbXZfdg?oc=5",
+      "published": "2026-02-09T08:00:00",
+      "summary": "ICICI Bank Holidays 2026 | State-wise ICICI Bank Holidays List 2026 . ICICI Bank Holidays 2026 - ClearTax .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.9376
+      },
+      "vader_sentiment": {
+        "label": "positive",
+        "confidence": 0.7783
+      },
+      "keywords": [
+        "2026",
+        "bank",
+        "bank holidays",
+        "holidays",
+        "icici"
+      ]
+    },
+    {
+      "title": "February 2026 bank changes: These rules are changing as SBI, HDFC Bank, ICICI Bank and PNB revise charges - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPd24zMGxwVkdLdUYyN3RQU1FKYWFvM3dLZWx2WjhKa0ZYT2kwb1JaSk5ucDN4VzN4d3k3THRXazZlNEdjMHpFRkNCU0xHYU5VQXBTemJSeG9FbmZOM2RIZVB6Sm5yMVRSTEdyMjV4NExPRnpKZHhYczJYNkdaTjlXZHV5dnljVmRpRGd0WHVaTnliS0Q1RUFRV0RLZ2pRckNidHBMZmlpUmUxWFpIdnpwRGwxUkROT05WSEJETW5yNGZKT3pwWmV6cjRjTmI4bUJzUHNjZ1pMaWkxVEhKcVhXSGJBbFF6Qm5HYU9Ka1NXeGFHRTBTT3o2ZTdjZ3lIaFFzVS1yWGQtUkNsUzFmRk9SR1VORjV5dHJQemJlSUdWS1AtbVVJZWtoRklmcmViWFHSAbQCQVVfeXFMTm1KdlFmU3lPWDNVVHlRTjJ4MmZ6YTdKRUthWjJ1ekt4eGR6dTktbWRuRHFvb1duQktNNG5JSmNfRGpTbnhpMVZpdGhaSldmSUZRSjhIOHlGeGhHMXlma3c3QVlLUkZVU0hXWFRvR1Rnc2xhak5ZRlZPNWxVQTIzajRyTi1kOXMyam1lV0RWTXZVNU1oRWI2am1ZM0Q4QnVwTFMtVkM2aUdlSzk0ZGNIaXkwSVVSM2E1OEpTc201TW5tNm90SXo1VVNybm43MG8wYkpNYjFJNzBpVVdRaklBcHhHRWdqbGl6MDhxX2pPWFlCSklSQ0pabDJ1ZHNMd3J1M0QzUkdoNm8zc2V3b09lTWtoZGlKMnBINGk3eEtFY1RDVm1JbFgwY05DUUI1cnl0Mk9MMHI?oc=5",
+      "published": "2026-01-31T08:00:00",
+      "summary": "the rules are changing as the charges are revised . the rules are changing as the charges are revised . the Times of India has released a report on the changes . the rules are changing as the charges are revised .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.8126
+      },
+      "vader_sentiment": {
+        "label": "negative",
+        "confidence": 0.6486
+      },
+      "keywords": [
+        "changing",
+        "changing charges",
+        "charges",
+        "charges revised",
+        "revised"
+      ]
+    },
+    {
+      "title": "ICICI Bank credit card rule changes from February 1, 2026: BookMyShow complimentary movie benefit to be di - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQODEzUEMzeF9WanJCaGxrcE9fNXhYT2U4TU1KUHJNSlVhMTNaUG42WVJyeWlrQXVTSE40OXk1aXhOekxmNmRScXVoWkVwN3o4bDQ2eldfX3BLSG44ZG5jTjFUc1ZIZXkyeWdBeFNRX3V6Q3pmMUtZbWN1VEFaSmo2NUtjRmNDbnpfVmdmZU5xSlFsM25IdnNYMTB6dzZfYlVES2duQ2VXdVNCRXNDYkdrU3ZWNElBMjNUenktX1F5OUFCN0EyQVlJMTYzQTBYMnNBbmhYWU5wd2xkR0h4QVVIbUg3X2lkdjh6aWdXYVBSYjVfNUxqQ1RuV1hZbjhQZl9fcmg3WnhaVWlJZDJ1UmJtUC1wZ0Eybko0U2V6LXVKdmg1VUNtQkHSAasCQVVfeXFMT3lSb3lPMTdyOWhPLWZ1Um1mNm1GdjdfUjUyZEN6VWwtNHhKRkthSUVRRnlYd3ZJS21GcHluQl9EOFZxNWpOakpycUFMLS0zUkptejFnTF9TQnJGSW5oelZ0QjItY21EcWxkbklPVVFMLVF4M2VndFVLemFlZGdyQ3V1SlIwaHA4cS10NW95d1BnaUJQcDBzZXpSODI2MFFXeGUtMTlSSDFuc3FsVVZSS0dJLXlSTUJSb1dWd2VMbTE2WHU1YXFCUmw5R2VNdFc2Z1Bac05LeGx1SXlpMjdrSVFzNWtmVkNNMXM0c1hpTUxMc0NOUkFKUGNxLUhlTHZsbHZ4UXBYaXN5aENzbkJma0F1VlVmbTJpNXFaVUM2NE53Yy1JVW9LZ0hBREk?oc=5",
+      "published": "2026-02-01T08:00:00",
+      "summary": "the credit card rule changes from the bank's ii bank credit card rule to be di . the rule changes from the bank's credit card rule to the bank's credit card rule .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.9461
+      },
+      "vader_sentiment": {
+        "label": "positive",
+        "confidence": 0.8555
+      },
+      "keywords": [
+        "rule",
+        "bank",
+        "card",
+        "card rule",
+        "credit"
+      ]
+    },
+    {
+      "title": "Stock Insights Today: Reliance, HDFC Bank या ICICI Bank किस शेयर में कमाई? #sharemarket #ZeeBusiness #AnilSinghvi - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNUFBfa3NzMkxHSUs4VTM0NkJRLTlzWWZaeUJ4bkxtNkdfSG1kTFdLYzBEOGVzY3NKMzJUMWdpczVHV0IyVkMwVGlzanlxLThWLWtrQU9Zb0hvdzdvY3p3MGU0X0xTQnNQMmVBb25pSy1jcm96T0VaekZFWkxPOW1hQmhWcTUwWEJoQkNRU2dkWU5PTFVmMUQxUk01LVhibFNNYmZ0bjFKNE9VSV9nZjdkYzRQeEtyd19VN1lsLU1jQWo4QWlXaUE0QldRcnhscFdhX3QwNE9ua1pGdWRvRC1iSlNoSjFGMXpWY3hzZlhpTXhKWW1Xak1KSzI1TkF2b1VBZVhCR1Vnck5GT0ZlU1pWR0FUXzRRMmZTSlVPeXhMWUlRTUVqd0N4Zm9keW5IYVN3Xzl1Z19zNnRJYVZVTDFVZzZiVmdtbFNYaDFxWXFhaWhxTkFWbVZkZXlPTE1ab2NVU0QxX2VYcERoYXRJa2VfVGk0YUdqZ0hvYjEwQ2p1anVzR1lSWWZOZTQ3UQ?oc=5",
+      "published": "2026-02-16T04:36:59",
+      "summary": "ICICI Bank     ? #sharemarket #ZeeBusiness #AnilSinghvi - Facebook . . .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.9457
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "anilsinghvi",
+        "anilsinghvi facebook",
+        "bank",
+        "bank sharemarket",
+        "facebook"
+      ]
+    },
+    {
+      "title": "RBI nod allows ICICI Prudential, ICICI Bank group to buy up to 9.95% stake in Federal Bank - CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYTdSbTN0bk9KR0pmN3otRjB4bEQxMVdnQ0lsTWVBZkZTRWlQbXZXNGRxenF5X1lzelUtOFJfYndkLWJ6NDJmSHh0MnVTaTNLRloxbjV4dmRDTkhCaE9CRF9fMldZUnRHZDdRU2JDOFM1a0U5VzY3WTFqSC1uZFhxbnFQdDNfaTM5ZVFXc3AxNGZ6ZGJlYzR3b084X3FMT1l1U1dJNENtM0FOWnZEQ2xOZVFMa0NUYmE5QVlGM1A1ZF9nY250VXF3WEZFenVNWWJWLUJPYdIB2gFBVV95cUxOa1VILXBPeEhkUUZNOVlMX0Y3Rmx4QzZEb1k4U3g3TXlPQTRDSEtCaVJ4YWJudGNST0ZXd1FEM2hTbXFFYWUzOGh1aUdFc3YyX3hLLU41RUNpZk5neE9MZVEyR0xnUGJuRzh4TVc1YVBZUndrNUVoUERmbktMYzZLRzNLNFR1LVFMMWltSDFFcFFSSlBDRHNlbXFvcjZuQ2pla0p3NW5hU0hTMzFkdURJa0daalRENVBQQml6cWVWTnpVNmEzbHczX2hraVpvclp5cnpmQVdodTU4Zw?oc=5",
+      "published": "2026-02-11T13:14:38",
+      "summary": "RBI nod allows ICICI Prudential, ICICI Bank group to buy up to 9.95% stake in federal bank - CNBC TV18 . ICICI prudential, ICICI Bank group, can buy up to 9.95% stake in the group .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.9082
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "icici",
+        "bank",
+        "group",
+        "95",
+        "95 stake"
+      ]
+    }
+  ]
+}
+]
+[
+    {
+  "company": "Bharti Airtel",
+  "total_articles": 100,
+  "articles": [
+    {
+      "title": "Bharti Airtel continues steady India growth with ₹6,920 crore profit - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV2JnNHU4aU1sVEYzZ2Rmb3VIbUEyNFlfOWhZQ2xFd3VNS0luOEc3OHdoSzlDUjRocHhiVk9xdk1leVRPMXQtVmVLUWt3SEE0ZnJOVVBOMzdmREpHSjdtTXJmWkZyRi1XdEloRmJ0R3RyaUU4ZW9iX2x6MlRzc092aU9rZjVKdlRUVTFQWkxIWERqbnlzbFYyN0RoVGpSbmFaVk9YSzRONzhpZHNKODlfN1FnbVIzZnRTTjE40gHCAUFVX3lxTFBJZS1kVXlraWlEYjJDalhUOWRZMHJtb2R2Z182WFlmQXpfdkstWnpiNlkxekE3YVVHdkhFaHJDQlVDRWMtX0NBckxxOFVmVlNKM2l5UnhtdUhPMlkzeERfNWNIYVBQRU84Zjl4MFdUTG1WOVNOUl9GTHpjVFMxMW05YVBjblN6cG5yNURmMmpQeWNwS3BILWVlTEcwMjhDeUJ3ZnMySlpWNk1uOE5rYTZwRk9DM2o1ZUY5SU1mem9LZTlR?oc=5",
+      "published": "2026-02-05T08:00:00",
+      "summary": "Bharti Airtel continues steady growth with 6,920 crore profit . the Hindus are chasing 6,920 crore profit . the 6khn profit is the Hindus' biggest .",
+      "finbert_sentiment": {
+        "label": "positive",
+        "confidence": 0.9029
+      },
+      "vader_sentiment": {
+        "label": "positive",
+        "confidence": 0.8834
+      },
+      "keywords": [
+        "profit",
+        "920",
+        "920 crore",
+        "crore",
+        "crore profit"
+      ]
+    },
+    {
+      "title": "Bharti Airtel eyes 25% share in India's data centre market - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWVFPTWNrTGt6UmdQTGpQeG1aeXlEbnFoR09HS05TeGdoTEZMdVNmbW5USlY0c05SaDJDNG9pejhkZE1sRVVGbTB3Y29jS29sdVU1UFJxQldzS3pZdXUxb2dFeDkyakZyZG1nSGFfd2J2YXNvVEtvdHFjcWhWaGVRUnZ3S2VRakRVUWQtc0dTX0NOeG5ZN1pXTzRndmNjcTFMeURDdTNHTDRYbkdHMGF4WUhnNkhMOFRSR1ByY1VkSlVFTFV2WUFwTER2YlRTamJTb2phbFlEQdIB3AFBVV95cUxQdXpzM3FaQjFFNjNnN1lqSUoxdnBFSE1jajlZelZWTWJXSDh1QVJFeWtpNTdjeVRkUG5DazViZ0ZUZkZXWVNSbDhnUmJ2bW9hTEVpMDhnSW5NMFFwN2tWcFk5ZTY4T3JpSTcwam5HVF9jOTVBcnQ5WVI2RWJUblE3cjNBbjFKYzNtQmd6aFplNUtqdmJYYl9RQ3BwbjBRcGpiX2VPZ09PRnJ6QlVWTE41dEtUZE5vcFRneFpIWnhtXzVmMEYwYUZQUERyYlZ0RGlKc2F3VE5wR3lhSzll?oc=5",
+      "published": "2026-02-07T08:00:00",
+      "summary": "Bharti Airtel is a 25% share in the data centre market . the economic Times reports that the market is a big share . the market is a big share in the data centre market .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.8549
+      },
+      "vader_sentiment": {
+        "label": "positive",
+        "confidence": 0.6808
+      },
+      "keywords": [
+        "market",
+        "share",
+        "big",
+        "big share",
+        "centre"
+      ]
+    },
+    {
+      "title": "Bharti Airtel Q3FY26 results preview: Analysts eye Arpu, margin growth - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORGFib1lYNk9lazRqNktMbFBST05rUVo3eDd0YlhKUGpaaUFmR0N4Yl9odnhiei01XzRJZHFfX2xxZXpoSEt5b0RrSjViTTR1OUlLamd0T1Q3NzJ1TkdwUnhNOUJydWhYendnUkVjcFhQdE5MZFR3Nkp5bXBOdVBpVi1OTHVoY1lNLXVyYWRGVm5vbEQ2RmlxZEI4TGM0eUNuUGw4UWVVT0ZnRFoxSUtyazZxRjBuRW5peWdfdHNZdXVRYWxNMFpXNEpvaHVwVDhu?oc=5",
+      "published": "2026-02-03T08:00:00",
+      "summary": "analysts eye Arpu, margin growth - Business Standard . analysts eye april's upcoming bharti airtel Q3FY26 results preview . april's results preview is a re-run of the bharti airtel Q3FY26 .",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.9133
+      },
+      "vader_sentiment": {
+        "label": "positive",
+        "confidence": 0.3818
+      },
+      "keywords": [
+        "airtel",
+        "airtel q3fy26",
+        "analysts",
+        "analysts eye",
+        "april"
+      ]
+    },
+    {
+      "title": "Airtel Q3 results: Revenue likely to grow up to 20% YoY aided by higher ARPU; check key technical levels - Upstox",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcGpia0ZzZ1ZzdkJLYVNLZTRxUnhzTlAtVDNYVkFuVnhHdFJBOXpFTHpPRG04b2NYNTYwandvNFpiaE5haUQ0Q3RNWVh0ZG1DYU5OY1FXLWVsTldoNnlhV2JISXdMcTJXRktwd0hkTFpVa0dIOXhiTF83d0E3cVRJUG9hd1lla0lvb1F0ZlR0V25kc2xzdXlHZWRPOHItZlg1QllUWVVzWmJsR2JvRVN5RTZoTGlQUzVfU1RKVDFUd1dpYl94X2x1aEhJSXdnZzF4X1BZbjh1eVV3ZGdOalQyd2ltZ3dGa1p5TnJpaXVpMWNyYXZMN1lR?oc=5",
+      "published": "2026-02-04T08:00:00",
+      "summary": "Q3 results from airtel Q3: Revenue likely to grow up to 20% YoY . check key technical levels . upstox . . . . .",
+      "finbert_sentiment": {
+        "label": "positive",
+        "confidence": 0.9284
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "q3",
+        "20",
+        "20 yoy",
+        "airtel",
+        "airtel q3"
+      ]
+    },
+    {
+      "title": "Bharti Airtel Q3 FY26 results: Net profit before exceptional items rises 25.5% YoY to Rs 6,920 crore - Moneycontrol",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQM0xlRGFPdy1vT05HUWZtN1R4U2hJSU1YbTZtak9ENTdEWldYdTkzWnBVWDRzRUJVTDBwM0dGdW5ESHByd3J0NlhkWnZnTVViYU1sWGNVTHRzNVFaSmYxWHZGVTNZc01ILTlVbGZIbHh1M2lTdXU2MkRvZVRWblJLMFdXaVk4Mkw4Zjk3Y2FkQ0Y0cGEtZDB1dWlndXlpaXJrQTI0RlFRZHBPQ1NIaUtadjBSc3BZQ0xVR0NaWm45aTBPbDRTZ1pMbFVya05aNUpxanVwNTUwekNHaGMzal9OVmkzVlAzU1VYRU44eDVYZWhCN3dDWGNJ0gH8AUFVX3lxTE85bFFUU2xicmxFakFKdl9tSGtWaEw4MzB4UFZpeUVqR05XNDEybjdaVm92bGZlOGZuWkYwR1FmeGVJSWNsdldnVllYOTVHUzVxVUU0UzhNOHExTkowVThwYmZ4TUhVdjRBUmhadU9UcHg5RjU0TDduUUtRSjQxejhzUG1YVkFvODlsZ1RMSnNCOWczcE1OMm5nODRsdDRTeFZqZ29pV3pNdTc1c2djTFpfaUFDNlJRRFBsVWp1Tm9sRGdjZHd2MkdGS1RTaFZVc2JLNGpWTWxXTGVodkNldkQzNTB3c0ozWng4VXRra2RkUGZFS0RTOEJGeVludg?oc=5",
+      "published": "2026-02-05T08:00:00",
+      "summary": "net profit before exceptional items rises 25.5% YoY to Rs 6,920 crore . moneycontrol has a re-investment plan to make the re-investment .",
+      "finbert_sentiment": {
+        "label": "positive",
+        "confidence": 0.5715
+      },
+      "vader_sentiment": {
+        "label": "positive",
+        "confidence": 0.4404
+      },
+      "keywords": [
+        "investment",
+        "25",
+        "25 yoy",
+        "920",
+        "920 crore"
+      ]
+    }
+  ]
+}
+]
+[
+    {
+  "company": "Adani Enterprises",
+  "total_articles": 100,
+  "articles": [
+    {
+      "title": "Adani Enterprises shares fall 2% as firm says in talks with US Office of Foreign Assets - Moneycontrol",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeXlDQW9aakVxVXRWdHRyQnp3OVNSbnlSbmkyVW8tSktEdjl1ckZvZ2pnZ3Q4QWRzWHpWbFdWb05YQ1I3SlVCTTFMUkFyVXV2TFZTZXYtQmlrdXpmS3Q4VUltbkg0aGtGcGRwbTZzRzZ1UF9tNVg5cDZEeUFyYVQydUM3Q0tmQUVLaDlka3Blc0tIZHFMSThjTHRsdnJrdGNuNzRIcDE0NFVqY2ZLN2NaSjIwczMzY2FYOVNYQ29LMGxuODdEcjE1OFlaTkEwcFFoY1pnOVNoUFhQb3F5bk01VDNoQXhrUdIB6wFBVV95cUxNNXh1dEVPai14Rm9QXzBYSk5IM0JIS1RvQmY4UGtQNWRwdXVwaF9WVDF0TGg1R1hheGRzLVRBYTBkdTNqaTh2bTVpWlNVbWpici1qR0hMeUxibXRuNzhGQjgwaV9LOHZzVlBOSmpnZnF4YWlFdTBoWnRkWkpxSldIcjhpZEdhT1pxR2pxV1gyZUpqcU53OFJhdFVnbmYybkV0WkVvaGNjUXlzV0tDN19Yc1lDZk9EMERwVHFjWnplRExQRlk3OGlMRGg3Q0xRTkRHOERWOFhVbWNjeEhJaVlkRjNYV2htN2NqcFJF?oc=5",
+      "published": "2026-02-10T05:39:11",
+      "summary": "Adani Enterprises shares fall 2% as firm says in talks with US office of foreign assets - Moneycontrol . firm says it is negotiating with u.s. office of foreign assets - Moneycontrol .",
+      "finbert_sentiment": {
+        "label": "negative",
+        "confidence": 0.9464
+      },
+      "vader_sentiment": {
+        "label": "positive",
+        "confidence": 0.5574
+      },
+      "keywords": [
+        "assets",
+        "assets moneycontrol",
+        "firm",
+        "firm says",
+        "foreign"
+      ]
+    },
+    {
+      "title": "'No Allegations Against Company': Adani Enterprises To Stock Exchanges - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX1Z5cE5JcHF0UVlwRGV5eG9IM2ZFRVhyZ2QwTFRzWVRTNVNmelVIcFJGeEpnazJ1U29ES3N1VmNvdDRMdVItLWJ0WE9oY05LeG1VWDFrUUVvN0I0ZGtDcTlKcUtSMWxaMUJvMHJMVjhVME55U1BlbHVvaloxVlgxRkNwbENpODlPRm03Y3NaRHJza1BaYXhhSXVGYlBzU25NaENPZWViWFYwbWRG0gG0AUFVX3lxTE1KZk1veUJ5ZktxQlFtb2FPaGJZMGFhOC1TNlBRLW9YdFhsV1dWMmlEVHE5TG50eEdycFcwUGxCaEptU3h4dTBSUTVHaGpldmtBWWJ5SmQxTjNJREh4Z01Kb1pTM25tckl3NHhYYnBPR29BUnhWa2cydC1fc1NIRmN3R1ktdXRQa2ozSFVrZmpSZ050bXlRMEYyYzZfVk9jM3RLemdvME9DM2U2Q2pmYTVUMjRJVw?oc=5",
+      "published": "2026-01-27T08:00:00",
+      "summary": "'No Allegations Against Company': Adani Enterprises To Stock Exchanges . NDTV . 'no Allegations Against Company': 'adani Enterprises To Stock Exchanges'",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.9214
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "adani",
+        "adani enterprises",
+        "allegations",
+        "allegations company",
+        "company"
+      ]
+    },
+    {
+      "title": "Adani Enterprises tanks 11% after U.S. SEC seeks to issue direct summons - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON2xtVUZVaHc3MFlhYW9uWXctbDQ2dTZrb2JReXVjN2o3cmoxdE95ZDNvMU8zbmEwVVdrdTVaYXBGUkNiUDdSZ0pnMTBuTURSTWxhQUpHQ3Z1eUEza252cm5IVC00a1ZWS0VqOUJ3c2xsVDZWS3ZCd1pfVzFPUi10cEFNc2ZiMlRuYVNCbTZ1OWhHal9DUzR3bjJVX09xRmdfdWhLQnJnbGlqdW1Ea2dKZ251SUJ3ZkNtTkpzeV91ejR5UjY2bG91MWF30gHQAUFVX3lxTE1qTlBpbE5JbXhZQURLV0xzX1ZsUDJSdHlpX2JYc0RDVGF3c0pwUTdNRUQtdV9oQ1NKV19YU0tYTzZ5Z3dUWGZRMFd3Sm93Z0NwajNEd3ZTemtNWEJPazAyaUV0bnFYNDNMRzI1UzRRZzRyd0pQOHFXdXdiVnZJd2ExcGZDNUdlYVJqUUJ0MEhqdFVMWENCdWFndkdSNlNlSVloX0lha3EyNDRLZEZLYnFBcEQ3TmNIZmRSX3gyYjZMM3pjUmZZM1c0bjV6LVRxV0M?oc=5",
+      "published": "2026-01-23T08:00:00",
+      "summary": "the Hindu summons are pending . the summons are being issued by the u.s. s. c. s. c. s. c.",
+      "finbert_sentiment": {
+        "label": "neutral",
+        "confidence": 0.9024
+      },
+      "vader_sentiment": {
+        "label": "neutral",
+        "confidence": 0
+      },
+      "keywords": [
+        "summons",
+        "hindu",
+        "hindu summons",
+        "issued",
+        "pending"
+      ]
+    },
+    {
+      "title": "Adani Enterprises issues clarification, says it is not party to US legal proceedings - Mint",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa3RQTVhuRGVmaktfQzJIbGYtUEl2S1k5WWI1cjBqbXRiNFdZR25naTluS0pGcmNiNmVFUk9GYlg5ZDJuaWVaOGxaZ25KQW5tNEVHbWxJZ3hqcHpCQ21ENml3MU85clhnQ1l4bVdEdFlNc3dRSkltc0hVUWR3T1lweE5zWE1Ebkd5RjhhT0Foc0VTVVRUWHdFVG1qWWJCWGc5ZlJ6NXVZWDh2azkxYmxpc0Q3aTE4WjNtLV9temVLSkh0dzNZTW1za2NNemIzVEo2Q1FOZ21BQjB4ZndBVl91cWFyZFM5QW9sNlHSAe8BQVVfeXFMUEhMb0RlOGpqRVJfYjg3V1dWcTRoY2tEcURiSm4tNFpCd2RNdUFHcWNWejZUOURvczZBckJETm9aYldBb3pBYnlpempTUE5LemQ5X1VDcktBd1VmQjIyVUlndjhCWF9fV2lQX0RrdGRQZWpzUDM4YlhmdFNwRXdqOXlJa0VkZVVrd1I1M2pSWUJOam1CVzlNOUNDUHVMVkh6S0EtaXpFNkZlN2xRV2VYTENHalEteXBBc2Y3V2psZTljekM3aURPWTVVeGotUmIzSndROGxXOVNrVENoMUJJRlVsLUh3dV9oUlZVamFXTjg?oc=5",
+      "published": "2026-01-24T08:00:00",
+      "summary": "Adani Enterprises says it is not party to US legal proceedings . Mint is suing the mint for a 'failure' in the u.s.",
+      "finbert_sentiment": {
+        "label": "negative",
+        "confidence": 0.9444
+      },
+      "vader_sentiment": {
+        "label": "negative",
+        "confidence": 0.7317
+      },
+      "keywords": [
+        "mint",
+        "adani",
+        "adani enterprises",
+        "enterprises",
+        "enterprises says"
+      ]
+    },
+    {
+      "title": "Adani Enterprises Q3 results: Net profit jumps multifold to ₹5,627 crore, revenue rises nearly 9% YoY - Upstox",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX1pSNXUxb0FCLUpfRjhEcTV0UW1Tb3pYcmQzUlZOYnNILXhUYllfMC1LcjlaWVcwdTV4bU5pNGo5LWZvbXM5eUp4MHBMNUpmUUJCckN3dzFKTGhoSXo0dHIxcEdWVnJUbEp1QkJvNk44dXh0dGdTR3FIdEdkLWhPTnFkbmgyd3N1M0xTbjdIZEoxZG1qZXM0b0tEUkRydUpicDlZVTFTaHZ1eXNyalFvdDlsM3FpblNyNF9ybWdtYUR4cWRpOXlSelp6Z3ZmUE5mOHRjbEVsNXg5UmRtbnhfSWVCRURPMll1a2loaVJkNjM?oc=5",
+      "published": "2026-02-03T08:00:00",
+      "summary": "net profit jumps multifold to 5,627 crore, revenue rises nearly 9% YoY - Upstox . adani Enterprises Q3 results: net profit jumps to 5,627 crore .",
+      "finbert_sentiment": {
+        "label": "positive",
+        "confidence": 0.9422
+      },
+      "vader_sentiment": {
+        "label": "positive",
+        "confidence": 0.7003
+      },
+      "keywords": [
+        "627",
+        "627 crore",
+        "crore",
+        "jumps",
+        "net"
+      ]
+    }
+  ]
+}
+]

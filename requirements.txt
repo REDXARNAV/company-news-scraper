@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+feedparser
+playwright
+newspaper3k
+transformers
+torch
+sentencepiece
+scikit-learn
+beautifulsoup4
